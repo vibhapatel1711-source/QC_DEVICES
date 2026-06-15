@@ -3,7 +3,9 @@ This repo has some basic superconducting qubit designs made using Qiskit Metal. 
 Files
 
 single_qubit_implementation - a single transmon qubit design
+
 meander_implementation - a CPW meander (used as a resonator/transmission line)
+
 four_qubit_implementation - four qubits, each connected to its own meander
 
 
